@@ -1,0 +1,5 @@
+ Responsive Flexbox Utilities 
+Exercise 7.1: 
+Create a navbar using d-flex, flex-column, and flex-md-row for responsive behavior. 
+Exercise 7.2: 
+Use justify-content-between and align-items-center in a card layout.
